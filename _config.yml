@@ -36,15 +36,15 @@ plugins:
 # this and add the path to the pages in order as they should show up
 header_pages:
 - index.md
-- speakers.md
+# - speakers.md
 # - organizers.md
 # - callforpapers.md
-- schedule.md
+# - schedule.md
 # - register.md
 # - application.md
-- info-for-participants.md
-- data-access.md
-- resources.md
+# - info-for-participants.md
+# - data-access.md
+# - resources.md
 # - papers.md
 # - contactus.md 
 # - infoforhubs.md
