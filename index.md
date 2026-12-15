@@ -9,7 +9,7 @@ layout: home
 
 ![](assets/img/padded_Levante-Logo-Initiative-Strapline-Colour-RGB.svg)
 
-# Save the date: Our next event is July 12-23, 2027!
+# Save the date! Next event is July 12-23, 2027
 
 ### Curious about what takes place? [Click here to browse last year's event.](https://levante-hackathon-2026.github.io)
 
