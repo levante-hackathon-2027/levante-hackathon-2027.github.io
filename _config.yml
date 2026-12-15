@@ -18,12 +18,12 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 
-title: LEVANTE Hackathon 2026
+title: LEVANTE Hackathon 2027
 email: levantehackathon@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
-  Information for LEVANTE Hackathon | July 6-17, 2026
+  Information for LEVANTE Hackathon
 baseurl: "" # the subpath of your site, e.g. /blog
-url: "https://levante-hackathon-2026.github.io" # the base hostname & protocol for your site, e.g. http://example.com
+url: "https://levante-hackathon-2027.github.io" # the base hostname & protocol for your site, e.g. http://example.com
 twitter_username: rethinkmlpapers
 github_username:  rethinkmlpapers
 
