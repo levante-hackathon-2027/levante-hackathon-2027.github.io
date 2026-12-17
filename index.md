@@ -27,7 +27,7 @@ Join us for talks, tutorials, and panel discussions, open to all!
 Selected hackathon participants will pitch, create, and present LEVANTE-related projects. *Note: Hackathon participants are required to attend the full two-week program.* **Applications will open in February 2027.**
 
 #### 🌍 Logistics
-All sessions are virtual. Exact times have not yet been confirmed — please check back for updates.
+All sessions are virtual. Sessions run from 7:00 to 9:30 am Pacific Time (14:00-16:30 UTC) each day.
 
 #### 🔗 Stay Connected
 - Save the date on your calendar
